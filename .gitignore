@@ -1,0 +1,7 @@
+node_modules/
+cypress/downloads/
+cypress/videos/
+cypress/screenshots/
+*.log
+.env
+.vscode/
